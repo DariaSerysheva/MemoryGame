@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  padding: 20px;
+  text-align: center;
+}
+
+.board {
+  margin: 20px auto;
+  display: grid;
+  gap: 10px;
+  justify-content: center;
+}
+.stats {
+  margin: 10px auto 15px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  width: 80px;
+  height: 80px;
+  background: #888;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  border-radius: 8px;
+  cursor: pointer;
+  user-select: none;
+  color: transparent;
+  transition: 0.2s;
+}
+
+.card.flipped {
+  background: #eee;
+  color: black;
+}
+
+.restart {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #4caf50;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+#difficulty {
+  margin-bottom: 20px;
+  padding: 5px;
+  font-size: 16px;
+}

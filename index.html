@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Memory Game</h1>
+
+  <div class="stats">
+    <span>Czas: <strong id="time">0</strong>s</span>
+    <span>Ruchy: <strong id="moves">0</strong></span>
+</div>
+
+  <label for="difficulty">Poziom trudności:</label>
+  <select id="difficulty">
+    <option value="easy">Łatwy (4×4)</option>
+    <option value="medium">Średni (5×4)</option>
+    <option value="hard">Trudny (6×6)</option>
+  </select>
+
+  <div id="memory-board" class="board"></div>
+
+  <button id="restartBtn" class="restart">Nowa gra</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
